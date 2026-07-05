@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Lucas Davi — Contato</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contato.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="produtos.html">Cardápio</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-img-area">
+          <span class="logo-placeholder-text">Café Lucas Davi</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <form action="busca.html" method="get" style="display:flex">
+          <div class="nav-search">
+            <button type="submit">Buscar</button>
+            <input type="text" name="q" placeholder="Buscar no cardápio..." />
+          </div>
+        </form>
+        <a href="cadastro.html" class="btn-nav">Entrar</a>
+        <a href="pedidos.html" class="carrinho-btn">Carrinho (3)</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="banner-contato">
+    <h1>Entre em Contato</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Estamos aqui para atender voce!</p>
+  </section>
+
+  <main class="pagina">
+
+    <div class="contato-info-grid">
+      <div class="contato-card">
+        <span class="contato-icone">[ Endereco ]</span>
+        <h4>Endereço</h4>
+        <p>Rua Lorem Ipsum, 123<br />Bairro Consectetur<br />Belo Horizonte — MG</p>
+      </div>
+      <div class="contato-card">
+        <span class="contato-icone">[ Telefone ]</span>
+        <h4>Telefone</h4>
+        <p>(31) 9 9999-9999<br />(31) 3333-3333<br />Seg–Sex: 7h às 20h</p>
+      </div>
+      <div class="contato-card">
+        <span class="contato-icone">[ Email ]</span>
+        <h4>E-mail</h4>
+        <p>contato@cafelucasdavi.com.br<br />lucas@cafelucasdavi.com.br<br />Respondemos em 24h</p>
+      </div>
+      <div class="contato-card">
+        <span class="contato-icone">[ Chat ]</span>
+        <h4>Chat Online</h4>
+        <p>Lorem ipsum dolor sit<br />amet consectetur.<br /><strong style="color:#2D6A4F;">Online agora</strong></p>
+      </div>
+    </div>
+
+    <div class="contato-layout">
+
+      <div class="formulario-contato">
+        <h2>Envie uma Mensagem</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Preencha o formulário abaixo e Lucas Davi entrara em contato.</p>
+
+        <form class="form-contato">
+          <div class="form-linha">
+            <div class="form-grupo">
+              <label for="nome">Nome Completo *</label>
+              <input type="text" id="nome" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-grupo">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" placeholder="seu@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-linha">
+            <div class="form-grupo">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" placeholder="(00) 9 0000-0000" />
+            </div>
+            <div class="form-grupo">
+              <label for="assunto">Assunto *</label>
+              <select id="assunto" required>
+                <option value="">Selecione um assunto</option>
+                <option>Dúvida sobre o cardápio</option>
+                <option>Rastrear pedido</option>
+                <option>Reclamação</option>
+                <option>Elogio</option>
+                <option>Eventos e reservas</option>
+                <option>Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grupo">
+            <label for="pedido">Número do Pedido (opcional)</label>
+            <input type="text" id="pedido" placeholder="Ex: CLD-2025-00123" />
+          </div>
+
+          <div class="form-grupo">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" rows="6" placeholder="Descreva sua dúvida ou sugestão..." required></textarea>
+          </div>
+
+          <div class="form-grupo form-checkbox">
+            <input type="checkbox" id="lgpd" required />
+            <label for="lgpd">Concordo com a <a href="#">Política de Privacidade</a> e o uso dos meus dados para atendimento.</label>
+          </div>
+
+          <button type="submit" class="btn-primario btn-enviar">Enviar Mensagem</button>
+        </form>
+      </div>
+
+      <div class="contato-lado-dir">
+        <div class="mapa-placeholder">
+          <div class="mapa-img-area"></div>
+          <p>Rua Lorem Ipsum, 123<br />Belo Horizonte — MG</p>
+          <a href="#" class="btn-secundario" style="font-size:14px; padding:8px 18px;">Ver no Google Maps</a>
+        </div>
+
+        <div class="faq-rapido">
+          <h3>Perguntas Frequentes</h3>
+          <div class="faq-item">
+            <h4>Qual o horário de funcionamento?</h4>
+            <p>Funcionamos de segunda a sexta das 7h às 20h, e aos sabados das 8h as 18h.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Vocês fazem entregas?</h4>
+            <p>Sim! Entregamos em toda a cidade. Frete grátis para pedidos acima de R$ 50.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Posso fazer pedidos para eventos?</h4>
+            <p>Sim, Lucas Davi atende eventos e reservas. Entre em contato para mais detalhes.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo-area"><span>Café Lucas Davi</span></div><p class="footer-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      <div class="footer-col"><h4>Cardápio</h4><a href="produtos.html">Todos os Itens</a></div>
+      <div class="footer-col"><h4>Empresa</h4><a href="quem-somos.html">Quem Somos</a></div>
+      <div class="footer-col"><h4>Ajuda</h4><a href="#">FAQ</a></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Café Lucas Davi.</p></div>
+  </footer>
+
+</body>
+</html>

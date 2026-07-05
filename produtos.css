@@ -1,0 +1,66 @@
+
+.banner-categoria {
+  background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%);
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.banner-cat-conteudo {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #FFFFFF;
+}
+
+.cat-eyebrow {
+  color: #FF6B35;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.banner-cat-conteudo h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.banner-cat-conteudo p {
+  opacity: 0.85;
+  font-size: 16px;
+}
+
+.categorias-abas {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.aba {
+  padding: 10px 20px;
+  border: 2px solid #F5E6D3;
+  border-radius: 30px;
+  background: #FFFFFF;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.aba:hover {
+  border-color: #2D6A4F;
+  color: #2D6A4F;
+}
+
+.aba-ativa {
+  background: #2D6A4F;
+  border-color: #2D6A4F;
+  color: #FFFFFF;
+}
+
+.produtos-grade {
+  grid-template-columns: repeat(4, 1fr);
+}

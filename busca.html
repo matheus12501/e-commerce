@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Lucas Davi — Busca</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="busca.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="produtos.html">Cardápio</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-img-area">
+          <span class="logo-placeholder-text">Café Lucas Davi</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <form action="busca.html" method="get" style="display:flex">
+          <div class="nav-search">
+            <button type="submit">Buscar</button>
+            <input type="text" name="q" placeholder="Buscar no cardápio..." value="cappuccino" />
+          </div>
+        </form>
+        <a href="cadastro.html" class="btn-nav">Entrar</a>
+        <a href="pedidos.html" class="carrinho-btn">Carrinho (3)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina">
+
+    <div class="breadcrumb">
+      <a href="index.html">Início</a>
+      <span>›</span>
+      <span>Resultados para "cappuccino"</span>
+    </div>
+
+    <section class="busca-barra">
+      <form class="busca-form" onsubmit="return false;">
+        <input type="text" value="cappuccino" placeholder="O que você está procurando?" />
+        <button type="submit" class="btn-primario">Buscar</button>
+      </form>
+      <p class="busca-resultado-info">Mostrando <strong>8 resultados</strong> para <em>"cappuccino"</em></p>
+    </section>
+
+    <div class="busca-layout">
+
+      <aside class="filtros-panel">
+        <h3 class="filtros-titulo">Filtrar Resultados</h3>
+
+        <div class="filtro-grupo">
+          <h4>Categoria</h4>
+          <div class="filtro-opcao"><input type="checkbox" id="cat-cafe" checked /><label for="cat-cafe">Cafés (6)</label></div>
+          <div class="filtro-opcao"><input type="checkbox" id="cat-gelado" /><label for="cat-gelado">Bebidas Geladas (2)</label></div>
+        </div>
+
+        <div class="filtro-grupo">
+          <h4>Preço</h4>
+          <div class="filtro-opcao"><input type="checkbox" id="p1" /><label for="p1">Até R$ 10</label></div>
+          <div class="filtro-opcao"><input type="checkbox" id="p2" checked /><label for="p2">R$ 10 – R$ 25</label></div>
+          <div class="filtro-opcao"><input type="checkbox" id="p3" /><label for="p3">R$ 25 – R$ 50</label></div>
+        </div>
+
+        <div class="filtro-grupo">
+          <h4>Restrições</h4>
+          <div class="filtro-opcao"><input type="checkbox" id="r-vegano" /><label for="r-vegano">Vegano</label></div>
+          <div class="filtro-opcao"><input type="checkbox" id="r-sem-lactose" /><label for="r-sem-lactose">Sem Lactose</label></div>
+          <div class="filtro-opcao"><input type="checkbox" id="r-sem-gluten" /><label for="r-sem-gluten">Sem Glúten</label></div>
+        </div>
+
+        <button class="btn-primario" style="width:100%;">Aplicar Filtros</button>
+        <button class="btn-limpar">Limpar Filtros</button>
+      </aside>
+
+      <div class="busca-resultados">
+        <div class="resultados-header">
+          <p>8 itens encontrados</p>
+          <div class="ordenar">
+            <label for="ordenar">Ordenar por:</label>
+            <select id="ordenar">
+              <option>Relevância</option>
+              <option>Menor Preço</option>
+              <option>Maior Preço</option>
+              <option>Mais Pedido</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="resultados-grid">
+          <div class="card-produto">
+            <div class="card-img"><div class="card-img-placeholder"></div><div class="card-badge">-30%</div></div>
+            <div class="card-corpo">
+              <p class="card-categoria">Cafés</p>
+              <h3 class="card-nome"><a href="produto.html">Cappuccino Especial</a></h3>
+              <div class="card-preco-area"><span class="card-preco">R$ 12,90</span><span class="card-preco-antigo">R$ 16,90</span></div>
+              <button class="card-btn">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+          <div class="card-produto">
+            <div class="card-img"><div class="card-img-placeholder"></div></div>
+            <div class="card-corpo">
+              <p class="card-categoria">Cafés</p>
+              <h3 class="card-nome"><a href="produto.html">Cappuccino Tradicional</a></h3>
+              <div class="card-preco-area"><span class="card-preco">R$ 9,90</span></div>
+              <button class="card-btn">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+          <div class="card-produto">
+            <div class="card-img"><div class="card-img-placeholder"></div><div class="card-badge">NOVO</div></div>
+            <div class="card-corpo">
+              <p class="card-categoria">Cafés</p>
+              <h3 class="card-nome"><a href="produto.html">Cappuccino de Baunilha</a></h3>
+              <div class="card-preco-area"><span class="card-preco">R$ 14,90</span><span class="card-preco-antigo">R$ 18,90</span></div>
+              <button class="card-btn">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+          <div class="card-produto">
+            <div class="card-img"><div class="card-img-placeholder"></div></div>
+            <div class="card-corpo">
+              <p class="card-categoria">Bebidas Geladas</p>
+              <h3 class="card-nome"><a href="produto.html">Cappuccino Gelado</a></h3>
+              <div class="card-preco-area"><span class="card-preco">R$ 16,90</span></div>
+              <button class="card-btn">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+          <div class="card-produto">
+            <div class="card-img"><div class="card-img-placeholder"></div><div class="card-badge">-20%</div></div>
+            <div class="card-corpo">
+              <p class="card-categoria">Cafés</p>
+              <h3 class="card-nome"><a href="produto.html">Cappuccino com Canela</a></h3>
+              <div class="card-preco-area"><span class="card-preco">R$ 11,90</span><span class="card-preco-antigo">R$ 14,90</span></div>
+              <button class="card-btn">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+          <div class="card-produto">
+            <div class="card-img"><div class="card-img-placeholder"></div></div>
+            <div class="card-corpo">
+              <p class="card-categoria">Bebidas Geladas</p>
+              <h3 class="card-nome"><a href="produto.html">Frapuccino Cappuccino</a></h3>
+              <div class="card-preco-area"><span class="card-preco">R$ 19,90</span></div>
+              <button class="card-btn">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="paginacao">
+          <button class="pag-btn pag-ativo">1</button>
+          <button class="pag-btn">2</button>
+          <span>...</span>
+          <button class="pag-btn">→</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo-area"><span>Café Lucas Davi</span></div><p class="footer-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      <div class="footer-col"><h4>Cardápio</h4><a href="produtos.html">Todos os Itens</a></div>
+      <div class="footer-col"><h4>Empresa</h4><a href="quem-somos.html">Quem Somos</a></div>
+      <div class="footer-col"><h4>Ajuda</h4><a href="#">FAQ</a></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Café Lucas Davi.</p></div>
+  </footer>
+
+</body>
+</html>

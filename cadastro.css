@@ -1,0 +1,184 @@
+
+.cadastro-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 72px);
+}
+
+.cadastro-visual {
+  background: linear-gradient(135deg, #2D6A4F 0%, #40916C 60%, #FF6B35 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 48px;
+}
+
+.cadastro-visual-conteudo {
+  color: #FFFFFF;
+  max-width: 440px;
+}
+
+.logo-grande {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 32px;
+  letter-spacing: 2px;
+}
+
+.logo-grande span {
+  color: #FF6B35;
+  filter: brightness(1.5);
+}
+
+.cadastro-visual-conteudo h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.cadastro-visual-conteudo > p {
+  font-size: 16px;
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.beneficios-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.beneficios-lista li {
+  font-size: 14px;
+  opacity: 0.9;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.5;
+}
+
+.cadastro-form-area {
+  background: #FFF8F0;
+  padding: 40px 48px;
+  overflow-y: auto;
+}
+
+.auth-abas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  background: #F5E6D3;
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 32px;
+}
+
+.auth-aba {
+  padding: 12px;
+  background: transparent;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #555555;
+}
+
+.auth-aba-ativa {
+  background: #FFFFFF;
+  color: #2D6A4F;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.auth-form h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.auth-form > p {
+  color: #555555;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.form-linha-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-check {
+  flex-direction: row !important;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.form-check input[type="checkbox"] {
+  accent-color: #2D6A4F;
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.form-check label {
+  font-size: 14px;
+  color: #555555;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.form-check label a {
+  color: #FF6B35;
+}
+
+.btn-auth {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555555;
+}
+
+.auth-link a {
+  color: #FF6B35;
+  font-weight: 600;
+}
+
+.form-login-opcoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: -4px;
+}
+
+.form-check-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.form-check-inline input[type="checkbox"] {
+  accent-color: #2D6A4F;
+}
+
+.esqueceu-link {
+  font-size: 14px;
+  color: #FF6B35;
+}

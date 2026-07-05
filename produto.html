@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Lucas Davi — Produto</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="produto.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="produtos.html">Cardápio</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-img-area">
+          <span class="logo-placeholder-text">Café Lucas Davi</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <form action="busca.html" method="get" style="display:flex">
+          <div class="nav-search">
+            <button type="submit">Buscar</button>
+            <input type="text" name="q" placeholder="Buscar no cardápio..." />
+          </div>
+        </form>
+        <a href="cadastro.html" class="btn-nav">Entrar</a>
+        <a href="pedidos.html" class="carrinho-btn">Carrinho (3)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina">
+
+    <div class="breadcrumb">
+      <a href="index.html">Início</a>
+      <span>›</span>
+      <a href="produtos.html">Cardápio</a>
+      <span>›</span>
+      <span>Cappuccino Especial</span>
+    </div>
+
+    <div class="produto-layout">
+
+      <div class="produto-galeria">
+        <div class="galeria-principal">
+          <span class="galeria-badge">-30% OFF</span>
+          <div class="galeria-img-placeholder">Foto do Produto</div>
+        </div>
+        <div class="galeria-miniaturas">
+          <div class="miniatura ativa">Foto 1</div>
+          <div class="miniatura">Foto 2</div>
+          <div class="miniatura">Foto 3</div>
+          <div class="miniatura">Foto 4</div>
+        </div>
+      </div>
+
+      <div class="produto-detalhes">
+        <p class="produto-categoria">Cafés · Especiais</p>
+        <h1 class="produto-nome">Cappuccino Especial Lucas Davi</h1>
+
+        <div class="produto-avaliacao">
+          <span class="estrelas">★★★★★</span>
+          <span class="avaliacao-num">4.9</span>
+          <span class="avaliacao-total">(214 avaliações)</span>
+        </div>
+
+        <div class="produto-preco-area">
+          <span class="produto-preco">R$ 12,90</span>
+          <span class="produto-preco-antigo">R$ 16,90</span>
+          <span class="produto-desconto">30% OFF</span>
+        </div>
+
+        <p class="produto-descricao">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Cappuccino artesanal preparado com grãos selecionados e leite vaporizado na hora.</p>
+
+        <div class="produto-opcao">
+          <div class="opcao-label">
+            <span>Tamanho:</span>
+          </div>
+          <div class="tamanhos-row">
+            <span class="tam-btn">P (200ml)</span>
+            <span class="tam-btn ativo">M (300ml)</span>
+            <span class="tam-btn">G (400ml)</span>
+          </div>
+        </div>
+
+        <div class="produto-opcao">
+          <div class="opcao-label">
+            <span>Adicionais:</span>
+          </div>
+          <div class="tamanhos-row" style="flex-wrap:wrap;">
+            <span class="tam-btn">Chantilly</span>
+            <span class="tam-btn ativo">Canela</span>
+            <span class="tam-btn">Chocolate</span>
+            <span class="tam-btn">Caramelo</span>
+          </div>
+        </div>
+
+        <div class="produto-opcao">
+          <span class="opcao-label">Quantidade:</span>
+          <div class="quantidade-controle">
+            <button class="qtd-btn">−</button>
+            <input type="number" value="1" min="1" max="20" class="qtd-input" />
+            <button class="qtd-btn">+</button>
+          </div>
+        </div>
+
+        <div class="produto-acoes">
+          <button class="btn-primario btn-comprar">Adicionar ao Carrinho</button>
+          <button class="btn-favorito">♡</button>
+        </div>
+
+        <a href="pedidos.html" class="btn-comprar-ja">Pedir Agora →</a>
+
+        <div class="entrega-info">
+          <div class="entrega-item">
+            <div class="entrega-icone-img"></div>
+            <div>
+              <strong>Delivery Grátis</strong>
+              <p>Para pedidos acima de R$ 50</p>
+            </div>
+          </div>
+          <div class="entrega-item">
+            <div class="entrega-icone-img"></div>
+            <div>
+              <strong>Pronto em 15min</strong>
+              <p>Feito na hora para você</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="calcular-frete">
+          <p class="frete-titulo">Calcular Entrega</p>
+          <div class="frete-form">
+            <input type="text" placeholder="Digite seu CEP" maxlength="9" />
+            <button class="btn-secundario">Calcular</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="info-abas">
+      <div class="abas-header">
+        <button class="info-aba ativa">Descrição</button>
+        <button class="info-aba">Ingredientes</button>
+        <button class="info-aba">Avaliações (214)</button>
+      </div>
+      <div class="aba-conteudo">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <p style="margin-top:14px;">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <ul class="produto-features">
+          <li>+ Grãos selecionados de origem</li>
+          <li>+ Leite integral vaporizado</li>
+          <li>+ Canela em po artesanal</li>
+          <li>+ Sem conservantes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="secao-titulo" style="margin-top:60px;">
+      <h2>Você também pode gostar</h2>
+      <p>Outros itens do nosso cardápio.</p>
+      <div class="linha-decorativa"></div>
+    </div>
+    <div class="relacionados-grid">
+      <div class="card-produto">
+        <div class="card-img"><div class="card-img-placeholder"></div><div class="card-badge">NOVO</div></div>
+        <div class="card-corpo">
+          <p class="card-categoria">Cafés</p>
+          <h3 class="card-nome">Latte de Baunilha</h3>
+          <div class="card-preco-area"><span class="card-preco">R$ 13,90</span></div>
+          <button class="card-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+      <div class="card-produto">
+        <div class="card-img"><div class="card-img-placeholder"></div></div>
+        <div class="card-corpo">
+          <p class="card-categoria">Bolos e Tortas</p>
+          <h3 class="card-nome">Torta de Limão</h3>
+          <div class="card-preco-area"><span class="card-preco">R$ 11,90</span><span class="card-preco-antigo">R$ 14,90</span></div>
+          <button class="card-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+      <div class="card-produto">
+        <div class="card-img"><div class="card-img-placeholder"></div><div class="card-badge">-20%</div></div>
+        <div class="card-corpo">
+          <p class="card-categoria">Lanches</p>
+          <h3 class="card-nome">Croissant de Queijo</h3>
+          <div class="card-preco-area"><span class="card-preco">R$ 12,90</span><span class="card-preco-antigo">R$ 16,90</span></div>
+          <button class="card-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+      <div class="card-produto">
+        <div class="card-img"><div class="card-img-placeholder"></div></div>
+        <div class="card-corpo">
+          <p class="card-categoria">Doces</p>
+          <h3 class="card-nome">Brownie de Chocolate</h3>
+          <div class="card-preco-area"><span class="card-preco">R$ 8,90</span></div>
+          <button class="card-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo-area"><span>Café Lucas Davi</span></div><p class="footer-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      <div class="footer-col"><h4>Cardápio</h4><a href="produtos.html">Todos os Itens</a></div>
+      <div class="footer-col"><h4>Empresa</h4><a href="quem-somos.html">Quem Somos</a></div>
+      <div class="footer-col"><h4>Ajuda</h4><a href="#">FAQ</a></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Café Lucas Davi.</p></div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Lucas Davi — Meus Pedidos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pedidos.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="produtos.html">Cardápio</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-img-area">
+          <span class="logo-placeholder-text">Café Lucas Davi</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <form action="busca.html" method="get" style="display:flex">
+          <div class="nav-search">
+            <button type="submit">Buscar</button>
+            <input type="text" name="q" placeholder="Buscar no cardápio..." />
+          </div>
+        </form>
+        <a href="cadastro.html" class="btn-nav">Entrar</a>
+        <a href="pedidos.html" class="carrinho-btn">Carrinho (3)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina">
+
+    <div class="breadcrumb">
+      <a href="index.html">Início</a>
+      <span>›</span>
+      <span>Meu Carrinho</span>
+    </div>
+
+    <div class="pedidos-titulo">
+      <h1>Meu Carrinho <span class="badge-qtd">3 itens</span></h1>
+      <a href="produtos.html" class="continuar-link">← Continuar Comprando</a>
+    </div>
+
+    <div class="pedidos-abas">
+      <button class="p-aba p-aba-ativa">Carrinho Atual</button>
+      <button class="p-aba">Histórico de Pedidos</button>
+    </div>
+
+    <div class="pedidos-layout">
+
+      <div class="pedidos-itens">
+
+      <div class="item-carrinho">
+          <div class="item-img">
+            <div class="item-img-placeholder"></div>
+          </div>
+          <div class="item-info">
+            <p class="item-categoria">Cafés</p>
+            <h3 class="item-nome"><a href="produto.html">Cappuccino Especial</a></h3>
+            <div class="item-variantes">
+              <span>Tamanho: <strong>M (300ml)</strong></span>
+              <span>Adicional: <strong>Canela</strong></span>
+            </div>
+          </div>
+          <div class="item-quantidade">
+            <button class="qtd-btn">−</button>
+            <input type="number" value="1" min="1" max="20" class="qtd-input" />
+            <button class="qtd-btn">+</button>
+          </div>
+          <div class="item-preco-col">
+            <span class="item-preco-unit">R$ 12,90</span>
+            <span class="item-preco-antigo">R$ 16,90</span>
+          </div>
+          <div class="item-total">R$ 12,90</div>
+          <button class="item-remover" title="Remover item">X</button>
+        </div>
+
+        <div class="item-carrinho">
+          <div class="item-img">
+            <div class="item-img-placeholder"></div>
+          </div>
+          <div class="item-info">
+            <p class="item-categoria">Lanches</p>
+            <h3 class="item-nome"><a href="produto.html">Croissant de Presunto e Queijo</a></h3>
+            <div class="item-variantes">
+              <span>Sem adicional</span>
+            </div>
+          </div>
+          <div class="item-quantidade">
+            <button class="qtd-btn">−</button>
+            <input type="number" value="2" min="1" max="20" class="qtd-input" />
+            <button class="qtd-btn">+</button>
+          </div>
+          <div class="item-preco-col">
+            <span class="item-preco-unit">R$ 14,90</span>
+            <span class="item-preco-antigo">R$ 19,90</span>
+          </div>
+          <div class="item-total">R$ 29,80</div>
+          <button class="item-remover" title="Remover item">X</button>
+        </div>
+
+        <div class="item-carrinho">
+          <div class="item-img">
+            <div class="item-img-placeholder"></div>
+          </div>
+          <div class="item-info">
+            <p class="item-categoria">Doces</p>
+            <h3 class="item-nome"><a href="produto.html">Brownie de Nutella</a></h3>
+            <div class="item-variantes">
+              <span>Porcao: <strong>Individual</strong></span>
+            </div>
+          </div>
+          <div class="item-quantidade">
+            <button class="qtd-btn">−</button>
+            <input type="number" value="1" min="1" max="20" class="qtd-input" />
+            <button class="qtd-btn">+</button>
+          </div>
+          <div class="item-preco-col">
+            <span class="item-preco-unit">R$ 8,90</span>
+          </div>
+          <div class="item-total">R$ 8,90</div>
+          <button class="item-remover" title="Remover item">X</button>
+        </div>
+
+        <div class="cupom-area">
+          <p class="cupom-titulo">Cupom de Desconto</p>
+          <div class="cupom-form">
+            <input type="text" placeholder="Digite seu cupom aqui" />
+            <button class="btn-secundario">Aplicar</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="resumo-pedido">
+        <h3>Resumo do Pedido</h3>
+
+        <div class="resumo-linha">
+          <span>Subtotal (4 itens)</span>
+          <span>R$ 51,60</span>
+        </div>
+        <div class="resumo-linha">
+          <span>Desconto (Cupom CLD10)</span>
+          <span class="desconto-val">− R$ 5,16</span>
+        </div>
+        <div class="resumo-linha">
+          <span>Entrega</span>
+          <span class="frete-gratis">GRÁTIS</span>
+        </div>
+
+        <div class="resumo-frete">
+          <p class="frete-op-titulo">Forma de entrega:</p>
+          <div class="frete-opcoes">
+            <div class="frete-opcao">
+              <input type="radio" name="frete" id="f-retirada" checked />
+              <label for="f-retirada">
+                <strong>Retirar no local</strong>
+                <span>Pronto em 15 min</span>
+                <span class="frete-gratis">GRÁTIS</span>
+              </label>
+            </div>
+            <div class="frete-opcao">
+              <input type="radio" name="frete" id="f-delivery" />
+              <label for="f-delivery">
+                <strong>Delivery</strong>
+                <span>30–45 min</span>
+                <span>R$ 5,00</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="resumo-total">
+          <span>Total</span>
+          <span>R$ 46,44</span>
+        </div>
+
+        <p class="resumo-parcel">ou em ate 3x de <strong>R$ 15,48</strong> sem juros</p>
+
+        <button class="btn-primario btn-finalizar">Finalizar Pedido</button>
+
+        <div class="pagamentos">
+          <p>Formas de pagamento aceitas:</p>
+          <div class="pgto-icones">
+            <span>Cartao</span>
+            <span>Pix</span>
+            <span>Dinheiro</span>
+          </div>
+        </div>
+
+        <div class="seguranca-badge">
+          Pedido 100% seguro e protegido
+        </div>
+      </div>
+    </div>
+
+    <div class="historico-secao">
+      <h2>Histórico de Pedidos</h2>
+      <div class="historico-lista">
+
+        <div class="pedido-historico">
+          <div class="pedido-h-info">
+            <p class="pedido-h-num">Pedido #CLD-2025-00098</p>
+            <p class="pedido-h-data">Realizado em 15/06/2025</p>
+          </div>
+          <div class="pedido-h-itens">
+            <span>Cappuccino Especial</span>
+            <span>Croissant de Queijo</span>
+          </div>
+          <div class="pedido-h-valor">R$ 27,80</div>
+          <span class="pedido-h-status status-entregue">Entregue</span>
+          <button class="btn-detalhe">Ver Detalhes</button>
+        </div>
+
+        <div class="pedido-historico">
+          <div class="pedido-h-info">
+            <p class="pedido-h-num">Pedido #CLD-2025-00071</p>
+            <p class="pedido-h-data">Realizado em 28/05/2025</p>
+          </div>
+          <div class="pedido-h-itens">
+            <span>Latte Caramelo</span>
+          </div>
+          <div class="pedido-h-valor">R$ 13,90</div>
+          <span class="pedido-h-status status-entregue">Entregue</span>
+          <button class="btn-detalhe">Ver Detalhes</button>
+        </div>
+
+        <div class="pedido-historico">
+          <div class="pedido-h-info">
+            <p class="pedido-h-num">Pedido #CLD-2025-00043</p>
+            <p class="pedido-h-data">Realizado em 10/05/2025</p>
+          </div>
+          <div class="pedido-h-itens">
+            <span>Brownie Nutella</span>
+            <span>Frapuccino Chocolate</span>
+          </div>
+          <div class="pedido-h-valor">R$ 27,80</div>
+          <span class="pedido-h-status status-transito">Em Preparo</span>
+          <button class="btn-detalhe">Acompanhar</button>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo-area"><span>Café Lucas Davi</span></div><p class="footer-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      <div class="footer-col"><h4>Cardápio</h4><a href="produtos.html">Todos os Itens</a></div>
+      <div class="footer-col"><h4>Empresa</h4><a href="quem-somos.html">Quem Somos</a></div>
+      <div class="footer-col"><h4>Ajuda</h4><a href="#">FAQ</a></div>
+    </div>
+    <div class="footer-bottom"><p> 2025 Café Lucas Davi.</p></div>
+  </footer>
+
+</body>
+</html>

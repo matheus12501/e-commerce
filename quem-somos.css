@@ -1,0 +1,261 @@
+
+.hero-eyebrow {
+  color: #FF6B35;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.sobre-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 80px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sobre-hero-texto h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.sobre-hero-texto h1 em {
+  color: #FF6B35;
+  font-style: italic;
+}
+
+.sobre-hero-texto p {
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.sobre-hero-numeros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.numero-item {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+  text-align: center;
+  border-top: 4px solid #FF6B35;
+}
+
+.numero-item strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 900;
+  color: #2D6A4F;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.numero-item span {
+  font-size: 14px;
+  color: #555555;
+}
+
+.mvv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.mvv-card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 36px 28px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+  position: relative;
+  overflow: hidden;
+}
+
+.mvv-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+}
+
+.mvv-missao::after { background: #FF6B35; }
+.mvv-visao::after  { background: #2D6A4F; }
+.mvv-valores::after { background: linear-gradient(90deg, #FF6B35, #2D6A4F); }
+
+.mvv-icone {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.mvv-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.mvv-card p {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.historia {
+  background: #F5E6D3;
+  padding: 80px 40px;
+}
+
+.historia-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.historia-texto p {
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.historia-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.historia-img {
+  width: 340px;
+  height: 380px;
+  background: linear-gradient(135deg, #2D6A4F, #40916C);
+  border-radius: 60% 40% 40% 60% / 50% 60% 40% 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 112px;
+  box-shadow: 0 20px 60px rgba(45,106,79,0.25);
+}
+
+.historia-ano {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: #FF6B35;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(255,107,53,0.35);
+}
+
+.historia-ano strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.historia-ano span {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.membro-card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 32px 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+}
+
+.membro-card:hover {
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+}
+
+.membro-avatar {
+  font-size: 64px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.membro-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.membro-cargo {
+  font-size: 13px;
+  color: #FF6B35;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.membro-desc {
+  font-size: 14px;
+  color: #555555;
+  line-height: 1.6;
+}
+
+.diferenciais {
+  background: linear-gradient(135deg, #2D6A4F, #40916C);
+}
+
+.diferenciais-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.diferencial-item {
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 32px 20px;
+  text-align: center;
+  color: #FFFFFF;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.diferencial-item span {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.diferencial-item h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.diferencial-item p {
+  font-size: 14px;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.historia-img {
+  font-size: 0;
+}

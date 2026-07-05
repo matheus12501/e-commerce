@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Lucas Davi — Cadastro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="cadastro.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="produtos.html">Cardápio</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <a href="index.html" class="logo-wrapper">
+        <div class="logo-img-area">
+          <span class="logo-placeholder-text">Café Lucas Davi</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <form action="busca.html" method="get" style="display:flex">
+          <div class="nav-search">
+            <button type="submit">Buscar</button>
+            <input type="text" name="q" placeholder="Buscar no cardápio..." />
+          </div>
+        </form>
+        <a href="pedidos.html" class="carrinho-btn">Carrinho (3)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="cadastro-main">
+
+    <div class="cadastro-visual">
+      <div class="cadastro-visual-conteudo">
+        <div class="logo-cadastro-area">
+          <span>Café Lucas Davi</span>
+        </div>
+        <h2>Lorem ipsum dolor sit amet</h2>
+        <p>Consectetur adipiscing elit. Crie sua conta e aproveite beneficios exclusivos do Café Lucas Davi.</p>
+        <ul class="beneficios-lista">
+          <li>+ Delivery grátis em pedidos acima de R$ 50</li>
+          <li>+ Acesso antecipado a promocoes exclusivas</li>
+          <li>+ Acompanhe seus pedidos em tempo real</li>
+          <li>+ Programa de fidelidade com pontos e recompensas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cadastro-form-area">
+
+      <div class="auth-abas">
+        <button class="auth-aba" id="aba-login">Entrar</button>
+        <button class="auth-aba auth-aba-ativa" id="aba-cadastro">Criar Conta</button>
+      </div>
+
+      <div class="auth-form" id="form-cadastro">
+        <h2>Criar sua conta</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+
+        <form>
+          <div class="form-linha-2">
+            <div class="form-grupo">
+              <label for="c-nome">Nome *</label>
+              <input type="text" id="c-nome" placeholder="Seu nome" required />
+            </div>
+            <div class="form-grupo">
+              <label for="c-sobrenome">Sobrenome *</label>
+              <input type="text" id="c-sobrenome" placeholder="Seu sobrenome" required />
+            </div>
+          </div>
+
+          <div class="form-grupo">
+            <label for="c-email">E-mail *</label>
+            <input type="email" id="c-email" placeholder="seu@email.com" required />
+          </div>
+
+          <div class="form-grupo">
+            <label for="c-cpf">CPF *</label>
+            <input type="text" id="c-cpf" placeholder="000.000.000-00" maxlength="14" required />
+          </div>
+
+          <div class="form-grupo">
+            <label for="c-telefone">Telefone</label>
+            <input type="tel" id="c-telefone" placeholder="(00) 9 0000-0000" />
+          </div>
+
+          <div class="form-grupo">
+            <label for="c-nascimento">Data de Nascimento *</label>
+            <input type="date" id="c-nascimento" required />
+          </div>
+
+          <div class="form-grupo">
+            <label for="c-senha">Senha *</label>
+            <input type="password" id="c-senha" placeholder="Mínimo 8 caracteres" required />
+          </div>
+
+          <div class="form-grupo">
+            <label for="c-confirma">Confirmar Senha *</label>
+            <input type="password" id="c-confirma" placeholder="Repita sua senha" required />
+          </div>
+
+          <div class="form-grupo form-check">
+            <input type="checkbox" id="c-newsletter" />
+            <label for="c-newsletter">Quero receber novidades e promocoes do Café Lucas Davi por e-mail</label>
+          </div>
+
+          <div class="form-grupo form-check">
+            <input type="checkbox" id="c-termos" required />
+            <label for="c-termos">Concordo com os <a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a> *</label>
+          </div>
+
+          <button type="submit" class="btn-primario btn-auth">Criar Minha Conta</button>
+        </form>
+
+        <p class="auth-link">Já tem conta? <a href="#">Faça login</a></p>
+      </div>
+
+      <div class="auth-form" id="form-login" style="display:none;">
+        <h2>Bem-vindo de volta!</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+
+        <form>
+          <div class="form-grupo">
+            <label for="l-email">E-mail *</label>
+            <input type="email" id="l-email" placeholder="seu@email.com" required />
+          </div>
+
+          <div class="form-grupo">
+            <label for="l-senha">Senha *</label>
+            <input type="password" id="l-senha" placeholder="Sua senha" required />
+          </div>
+
+          <div class="form-login-opcoes">
+            <div class="form-check-inline">
+              <input type="checkbox" id="l-lembrar" />
+              <label for="l-lembrar">Lembrar de mim</label>
+            </div>
+            <a href="#" class="esqueceu-link">Esqueci minha senha</a>
+          </div>
+
+          <button type="submit" class="btn-primario btn-auth">Entrar</button>
+        </form>
+
+        <p class="auth-link">Não tem conta? <a href="#">Criar conta grátis</a></p>
+      </div>
+
+    </div>
+  </main>
+</body>
+</html>
